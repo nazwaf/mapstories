@@ -1,0 +1,44 @@
+{
+  "name": "Story App",
+  "short_name": "StoryApp",
+  "description": "Aplikasi berbagi cerita.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/logo2.png",
+      "sizes": "132x132",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/logo2.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "label": "Tampilan Beranda"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tambah Cerita Baru",
+      "short_name": "Tambah",
+      "url": "/#/add-story",
+      "icons": [{ "src": "/public/icons/add.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Lihat Cerita Terbaru",
+      "short_name": "Terbaru",
+      "url": "/#/latest",
+      "icons": [{ "src": "/public/icons/latest.png", "sizes": "96x96" }]
+    }
+  ]
+}
